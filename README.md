@@ -1,20 +1,14 @@
-# 3d-project
+# A&G 3D Projects
 
-A responsive real estate showcase for Agarwal & Gehlot Realtors, featuring interactive 3D property models.
-
-## Run locally
-
-Open `index.html` in a modern browser or visit the deployed site root. It forwards to `Noida_3D_Landing_Page.html` while preserving project query links. The project details, viewer controls, and 3D assets are bundled into the page so it can be previewed directly from the folder.
+Responsive real-estate project showcase with interactive 3D viewers. The Vercel root route forwards to the landing page.
 
 ## Projects
 
-- Ivory County
-- Wave One
-- M3M Jacob & Co
-- County 107
+- Ivory County — source model: `IVORY3D/Ivory_County.glb`; browser-optimized model: `IVORY3D/Ivory_County_Optimized.glb` (also embedded in the landing page for local-file and Vercel compatibility).
+- M3M Jacob & Co — source model: `M3M_Jacob_Co_Sector97.glb`.
+- County 107 — source model: `County107_Redesigned.glb`.
+- Wave One — source model is embedded in the landing page.
 
-## Model source files
+## Deploy
 
-- `M3M_Jacob_Co_Sector97.glb` and the `M3M_Jacob_Co_Blender_Package/` folder
-- `County107_Redesigned.glb` and `County107_Redesigned.blend`
-- `ag-logo.png`
+Deploy the repository root with Vercel's static output. `index.html` redirects to `Noida_3D_Landing_Page.html` and keeps the selected project query string.
