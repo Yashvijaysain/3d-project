@@ -4,7 +4,7 @@ A responsive real estate showcase for Agarwal & Gehlot Realtors, featuring inter
 
 ## Run locally
 
-Open `Noida_3D_Landing_Page.html` in a modern browser. The project details, viewer controls, and 3D assets are bundled into the page so it can be previewed directly from the folder.
+Open `index.html` in a modern browser or visit the deployed site root. It forwards to `Noida_3D_Landing_Page.html` while preserving project query links. The project details, viewer controls, and 3D assets are bundled into the page so it can be previewed directly from the folder.
 
 ## Projects
 
