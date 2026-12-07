@@ -4,10 +4,10 @@ Responsive real-estate project showcase with interactive 3D viewers. The Vercel 
 
 ## Projects
 
-- Ivory County — source model: `IVORY3D/Ivory_County.glb`; browser-optimized model: `IVORY3D/Ivory_County_Optimized.glb` (also embedded in the landing page for local-file and Vercel compatibility).
-- M3M Jacob & Co — source model: `M3M_Jacob_Co_Sector97.glb`.
-- County 107 — source model: `County107_Redesigned.glb`.
-- Wave One — source model is embedded in the landing page.
+- Ivory County — V3 Estate model from `Ivory_County_V3/Optional PBR/Ivory_V3_Estate.glb` (embedded in the landing page; repeated landscape instances are reduced for browser performance).
+- M3M Jacob & Co — `M3M_Jacob_Co_Sector97.glb`.
+- County 107 — `County107_Redesigned.glb`.
+- Wave One — model embedded in the landing page.
 
 ## Deploy
 
